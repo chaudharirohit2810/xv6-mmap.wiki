@@ -6,9 +6,9 @@ The starting address for the new mapping is specified in addr and the length arg
 ## Implementations Done:
 
 - Pagecache implementation:
-  - Implemented pagecache on top of buffer cache.
+  - Implemented pagecache using buffer cache.
   - synchronized the pagecache using spinlock and sleeplock
-	- handled page cache coherency
+  - handled page cache coherency
 - Lazy mappings:
   - Page is mapped only when it is needed, this helps in optimal utilization of physical memory
 	- Done by handling the page fault for the addresses above the MMAPBASE
