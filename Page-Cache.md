@@ -18,7 +18,7 @@ struct cached_page {
   struct sleeplock lock;
 };
 ```
-The cached page stores the devide number, inode number, offset of the file. page stores the content of the file which is kalloced in the `pagecacheinit()` function. The structure is synchronized using a sleeplock. 
+The cached page stores the devide number, inode number, offset of the file which is used to find the page. page variable stores the content of the file which is kalloced in the `pagecacheinit()` function. The structure is synchronized using a sleeplock. 
 
 ### Important Functions:
 - **`pagecacheinit()`**:\
