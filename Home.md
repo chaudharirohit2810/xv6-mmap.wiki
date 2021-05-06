@@ -11,7 +11,7 @@ The starting address for the new mapping is specified in addr and the length arg
   - handled page cache coherency
 - Lazy mappings:
   - Page is mapped only when it is needed, this helps in optimal utilization of physical memory
-	- Done by handling the page fault for the addresses above the MMAPBASE
+  - Done by handling the page fault for the addresses above the MMAPBASE
 - Private memory mapping (MAP_PRIVATE):
   - Creates a private mapping
   - Updates to mapping are not visible to child processes
